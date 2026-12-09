@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/
+certs/
+tools/
+*.pem
+*.p12
+service-account*.json
+.DS_Store

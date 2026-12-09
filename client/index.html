@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarjetas de Fidelidad</title>
+<meta name="theme-color" content="#c2410c">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- Login / registro -->
+<section class="auth" id="auth" hidden>
+  <div class="logo">🪪</div>
+  <h1>Tarjetas de Fidelidad</h1>
+  <p class="sub" id="authSub">Ingresa a tu negocio</p>
+  <form id="authForm" novalidate>
+    <div id="nameWrap" hidden>
+      <label>Nombre del negocio</label>
+      <input type="text" id="aName" maxlength="40" autocomplete="organization">
+    </div>
+    <label>Email</label>
+    <input type="email" id="aEmail" autocomplete="email">
+    <label>Contraseña</label>
+    <input type="password" id="aPass" autocomplete="current-password">
+    <p class="err" id="authErr"></p>
+    <button class="btn block" id="authBtn" type="submit">Ingresar</button>
+  </form>
+  <p class="switch"><span id="switchTxt">¿Primera vez?</span> <button id="switchBtn" type="button">Crear cuenta</button></p>
+</section>
+
+<!-- App del comercio -->
+<div class="app" id="app" hidden>
+  <header>
+    <div class="logo" id="logo">☕</div>
+    <div>
+      <h1 id="hTitle"></h1>
+      <p id="hSub"></p>
+    </div>
+  </header>
+  <main id="view"></main>
+</div>
+
+<nav id="nav" hidden><div class="in" role="tablist">
+  <button role="tab" data-tab="clientes"><span class="ic">👥</span>Clientes</button>
+  <button role="tab" data-tab="resumen"><span class="ic">📊</span>Resumen</button>
+  <button role="tab" data-tab="programa"><span class="ic">⚙️</span>Programa</button>
+</div></nav>
+
+<div class="overlay" id="overlay"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="/vendor/jsQR.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

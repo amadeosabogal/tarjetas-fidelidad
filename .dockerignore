@@ -1,0 +1,10 @@
+**/node_modules
+**/.env
+service/data
+service/certs
+service/tools
+service/test
+service/scripts
+.git
+*.md
+**/.DS_Store

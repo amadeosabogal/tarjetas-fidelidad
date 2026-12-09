@@ -1,0 +1,27 @@
+{
+  "name": "tarjetas-fidelidad",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "dev:tunnel": "node scripts/dev-tunnel.js",
+    "test": "node --env-file-if-exists=.env --test test/",
+    "certs:dev": "node scripts/dev-certs.js",
+    "google:check": "node --env-file-if-exists=.env scripts/check-google.js",
+    "google:payload": "node --env-file-if-exists=.env scripts/print-google-payload.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "google-auth-library": "^11.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "jsqr": "^1.4.0",
+    "passkit-generator": "^3.7.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6"
+  }
+}
